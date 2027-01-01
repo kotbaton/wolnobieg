@@ -4,7 +4,7 @@ Spokojna gra 3D w przeglądarce: jazda gravelem po małych mapach. Bez wyścigó
 
 **Zagraj: https://kotbaton.github.io/wolnobieg/**
 
-- Sześć map: polskie jezioro, śródziemnomorska wyspa, wał wśród trzcin, pola z makami, jesienne góry i wydmy nad morzem.
+- Siedem map: polskie jezioro, śródziemnomorska wyspa, wał wśród trzcin, pola z makami, jesienne góry, wydmy nad morzem i kraina z bajki.
 - Doba płynie bez przerwy, a pogoda się zmienia: bywa mgła, deszcz i tęcza.
 - Można usiąść na ławce, na pomoście albo przy ognisku i popatrzeć.
 - Potrzebny jest komputer z klawiaturą i kartą graficzną. Telefony nie są wspierane.
